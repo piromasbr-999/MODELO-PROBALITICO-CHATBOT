@@ -38,9 +38,5 @@ por que o meu pc com essas configs:
       -osssssso.      :ssssssso.         │ ├󰻑 󰑃  Iris Xe Graphics
      :osssssss/        osssso+++.        │ ├󰍹 󰑃  1920x1080 @ 60Hz
     /ossssssss/        +ssssooo/-        │ ├󰾆 󰑃  4.56 GiB / 7.54 GiB (61%)
-  `/ossssso+/:-        -:/+osssso+-      │ ├󰓡 󰑃  216.06 MiB / 4.00 GiB (5%)
- `+sso+:-`                 `.-/+oso:     │ ├󰅐 󰑃  1 hour, 10 mins
-`++:.                           `-/+/    │ └󰍹 󰑃  1920x1080 in 15", 60 Hz [Built-in]
-.`                                 `/     AUDIO 󰑃  Fuxi-H3
-                                                                            
+    
 e meu pc superaqueceu com 86 graus entao estou postando isto no github para ver se alguem me ajuda
